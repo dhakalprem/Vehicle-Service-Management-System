@@ -144,6 +144,7 @@ vehicle_service_management
 ## 5️⃣ Database Design
 
 Customers Table
+
 Customers
 -----------
 CustomerId
@@ -151,7 +152,9 @@ Name
 Phone
 Email
 Address
+
 Vehicles Table
+
 Vehicles
 ---------
 VehicleId
@@ -160,14 +163,18 @@ VehicleNumber
 Model
 Brand
 Year
+
 Services Table
+
 Services
 ---------
 ServiceId
 ServiceName
 Cost
 Description
+
 ServiceRequests Table
+
 ServiceRequests
 ----------------
 RequestId
@@ -175,7 +182,9 @@ VehicleId
 ServiceId
 Date
 Status
+
 Payments Table
+
 Payments
 ---------
 PaymentId
